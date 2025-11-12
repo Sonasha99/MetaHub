@@ -4,12 +4,11 @@ The flowchart of Metahub
 
 <img width="421" height="481" alt="Untitled Diagram drawio" src="https://github.com/user-attachments/assets/ba4b8538-bd4e-4a6a-9a71-9645e2000ecb" />
 
+ 
  Key Highlights
-
 -  Modular design using OOP and SOLID principles
 -  Applied core design patterns: Singleton, Observer, Strategy, Facade
 -  Implemented dynamic module loading and basic role‑based access
--  Added personalization strategy for relevant content delivery
 -  Achieved measurable results:
     -  15% faster system response
     -  25% higher user engagement
@@ -18,7 +17,6 @@ The flowchart of Metahub
 ---
 
  Concepts Used
-
 - Object‑Oriented Programming: Encapsulation, Polymorphism, Inheritance
 - SOLID Principles: Single Responsibility, Open‑Closed, and others
 - Design Patterns: Observer, Strategy, Facade, Singleton
@@ -27,13 +25,11 @@ The flowchart of Metahub
 
 ---
 
-###  Tools and Technologies
-
+ Tools and Technologies
 - Language: **C++** (Core backend logic)
 - Libraries: **STL**, **Boost**
 - Build System: **CMake**
 - Design and Documentation: **StarUML**, **Lucidchart**, **PlantUML**
-- Testing (optional): **gTest** or manual validation
 - IDE: **Visual Studio Code**
 
 ---
